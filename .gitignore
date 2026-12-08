@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+# The battle.training test harness is downloaded on demand (see scripts/fetch-sdk.mjs);
+# it is the arena's own code, so it is not committed here.
+test/arena-sim.mjs
+test/local-test.mjs
+test/replays/
+# Never commit an account key. The CLI stores it at ~/.config/battle-training/key (0600).
+*.key
+.key
